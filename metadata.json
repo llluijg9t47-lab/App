@@ -1,0 +1,6 @@
+{
+  "name": "Tomorachi",
+  "description": "Un adorable juego de mascotas virtuales Tomorachi con progresión offline y minijuegos interactivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
